@@ -6,6 +6,7 @@
 
 # name = "alice" 
 # print(name, type(name)) 
+
 # age = 40
 # print(age, type(age))
 # marks = 85.5
@@ -21,11 +22,11 @@
 
 # 03 variables legal and illegal names:
 
-firstname = "alice" # simple case
-FirstName = "alice" # pascal case 
-firstName = "alice" # camel case 
-first_name = "alice" # snake case 
-name1 = "alice" # number case 
+# firstname = "alice" # simple case
+# FirstName = "alice" # pascal case 
+# firstName = "alice" # camel case 
+# first_name = "alice" # snake case 
+# name1 = "alice" # number case 
 
 # 04 input output: type casting : implicit and explicit age = int("89") 
 # age = int(input("enter your age: "))  # explicit type casting
@@ -54,12 +55,12 @@ name1 = "alice" # number case
 
 # 06 list 
 
-lst = []
-lst.append(1)
-lst.append(2)
-lst.append("hello world")
-lst.append(3.14)
-lst.insert(1, "alice")
+# lst = []
+# lst.append(1)
+# lst.append(2)
+# lst.append("hello world")
+# lst.append(3.14)
+# lst.insert(1, "alice")
 
 # lst2 = [1,2,3]
 # lst.extend(lst2)
@@ -105,18 +106,100 @@ lst.insert(1, "alice")
 # else:
 #     print("name is not available")
 
-class1 = ["asma","ayesha","anam","atif"]
-isnamehere = False
+# name = "ayesha" # assignment operator
+# if name == "ayesha": # comparison operator
 
-for name in class1:
-    if name == "amna":
-        isnamehere = True
-        break
+# class1 = ["asma","ayesha","anam","atif"]
+# isnamehere = False
 
-if isnamehere == True:
-    print("name is available")
-else:    
-    print("name is not available")
+# for name in class1:
+#     if name == "amna":
+#         isnamehere = True
+#         break
+
+# if isnamehere == True:
+#     print("name is available")
+# else:    
+#     print("name is not available")
+
+# lst =[ "atif", "ayesha", "anam", "asma" ]
+
+# if "asma" in lst:
+#     print("name is available")
+# else:
+#     print("name is not available")
+
+# 09 tuple 
+
+tup = (1,2,3,4,5)
+
+# tup.append(6)
+# print(tup) 
+
+# lst = list(tup)
+# lst.append(6)
+# lst.clear()
+# tup = tuple(lst)
+# print(tup)
+
+# tup = (2,)
+# print(tup, type(tup))
+
+# tup= (1,2,3,4,5)
+
+# lst = list(tup) 
+# lst.append(10)
+# tup = tuple(lst)
+# print(tup)
+
+# 10 dictionary 
+
+dct = {"name":"alice", "age":40, "marks":85.5} 
+
+# print(dct["marks"])
+
+# dct["name"] = "ayesha"
+# print(dct)
+
+# dct.update({"education":"BSCS"}) 
+# print(dct)
+
+# dct.pop("marks")
+# print(dct)
+
+# dct.remove("age")
+# print(dct)
+
+# print(dct.keys())
+# print(dct.values())
+
+# print(dct["name"], dct["age"], dct["marks"])
+
+# del dct
+
+# dct.clear()
+# print(dct) 
+
+####  primitive non primitive data types // pass by reference and pass by value /// 
+
+# a = 10 
+# b = a 
+# print(a, b)
+
+# a = 40
+# print(a, b)
+
+# c = [1,2,3]
+# d = c
+# print(c, d)
+
+# c.append(4)
+# print(c, d)
+
+
+
+
+
 
 
 
