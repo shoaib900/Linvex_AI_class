@@ -196,6 +196,54 @@ dct = {"name":"alice", "age":40, "marks":85.5}
 # c.append(4)
 # print(c, d)
 
+# 11 list comprehension 
+
+# lst = [1,2,3,4,5]
+
+# lst2 = [] 
+# for i in lst:
+#     lst2.append(i**2)
+
+# lst2 = [i**2 for i in lst]
+
+# lst2 = [] 
+# for i in lst:
+#     if i % 2 != 0:
+#         lst2.append(i)
+
+# lst2 = [i for i in lst if i % 2 == 0 ] 
+
+# print(lst2)
+
+# 12 functions  
+
+# def s():
+#     print("hello world")
+
+# s()
+
+# def add(a = 10,b= 20): # default parameters
+#     print(a+b)
+
+# add(20,20) 
+
+
+
+
+# def sp(a, b , *c):
+#     print(a + b + c[1] + c[0]) 
+# sp(1,2,3,4 )
+
+def ab(a,**b):
+    print(a + b["age1"] + b["age2"])
+
+ab(10, age1 = 20, age2 = 40) 
+
+
+
+
+
+
 
 
 
